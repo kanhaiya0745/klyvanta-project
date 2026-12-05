@@ -63,8 +63,14 @@ class WeatherController extends Controller
             });
 
             return response()->json($weather);
-        } catch (Throwable) {
+        } catch (Throwable $e) {
             // Keep provider errors and the API key out of the response; the homepage uses its fallback.
+            \Log::error('Weather provider error', [
+                'exception' => $e,
+                'message' => $e->getMessage(),
+                'latitude' => $latitude,
+                'longitude' => $longitude,
+            ]);
             return response()->json(['message' => 'Weather is unavailable.'], 503);
         }
     }
