@@ -1,0 +1,1 @@
+<h1>New enquiry</h1><p><b>Name:</b> {{ $enquiry->name }}</p><p><b>Phone:</b> {{ $enquiry->phone }}</p><p><b>Service:</b> {{ $enquiry->service }}</p><p><b>Message:</b><br>{{ $enquiry->message }}</p>
