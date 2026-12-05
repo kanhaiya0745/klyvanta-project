@@ -42,7 +42,13 @@
     <h4>Contact Info</h4>
     <ul class="ci">
      <li><b>Address</b>{{ config('site.address') }}</li>
-     <li><b>Phone</b><a href="tel:{{ config('site.phone_digits') }}">{{ config('site.phone') }}</a></li>
+     <li>
+      <b>Phone</b>
+      <a href="tel:{{ config('site.phone_digits') }}">{{ config('site.phone') }}</a>
+      @foreach(config('site.additional_phones') as $phone)
+       <br><a href="tel:{{ $phone['digits'] }}">{{ $phone['number'] }}</a>
+      @endforeach
+     </li>
      <li><b>Email</b><a href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></li>
     </ul>
    </div>

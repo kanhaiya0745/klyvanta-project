@@ -4,6 +4,10 @@ return [
  'tagline' => 'Complete AC & HVAC Solutions',
  'phone' => '+91 88825 27986',
  'phone_digits' => '918882527986',
+ 'additional_phones' => [
+  ['number' => '+91 99909 65184', 'digits' => '919990965184'],
+  ['number' => '+91 95604 04881', 'digits' => '919560404881'],
+ ],
  'whatsapp' => '918882527986',
  'email' => 'klyvantasolutionpvtltd@gmail.com',
  'address' => 'Registered Office: F3/B/7 SDV Lakkarpur, Gurukul Indraprashtha, Faridabad Haryana - 121003 ',

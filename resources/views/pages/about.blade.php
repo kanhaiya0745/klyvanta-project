@@ -28,17 +28,20 @@
    <article class="person">
     <img class="director-avatar" src="{{ asset('images/directors/ram-janm-sahu.jpeg') }}" alt="Ram Janm Sahu" loading="lazy">
     <h3>Ram Janm Sahu</h3><small>Founder &amp; CEO</small>
-    <p>With 10+ years in HVAC, Ram specializes in VRF systems, chiller plants and complete air conditioning solutions. He leads technical direction and project delivery across government, private-sector and GeM work.</p>
+    <p class="director-qualification"><strong>Diploma in Electrical Engineering</strong></p>
+    <p>Specializes in VRF systems, chiller plants and complete air conditioning solutions. He leads technical direction and project delivery across government, private-sector and GeM work.</p>
    </article>
    <article class="person">
     <img class="director-avatar" src="{{ asset('images/directors/ashok-kumar-sahu.jpeg') }}" alt="Ashok Kumar Sahu" loading="lazy">
-    <h3>Ashok Kumar Sahu</h3><small>Managing Director</small>
-    <p>A B.A. LL.B. graduate with 5+ years at RJ Refrigeration &amp; Air Conditioning, Ashok oversees finance, tax, accounts and statutory compliance, supporting sound governance and transparent operations.</p>
+    <h3>Ashok Kumar</h3><small>Managing Director</small>
+    <p class="director-qualification"><strong>B.A. LL.B., MBA in Finance</strong></p>
+    <p>Provides strategic oversight of finance, GST, ITR, TDS, accounts and compliance, ensuring sound governance and transparent operations. Routine accounting and tax filings are handled by the authorised accounts team or tax professional.</p>
    </article>
    <article class="person">
     <img class="director-avatar" src="{{ asset('images/directors/krishna-kanhaiya.jpeg') }}" alt="Krishna Kanhaiya" loading="lazy">
     <h3>Krishna Kanhaiya</h3><small>Executive Director</small>
-    <p>An MCA graduate with 3+ years at RJ Refrigeration &amp; Air Conditioning, Krishna manages administration, documentation, records and internal coordination to keep daily operations running smoothly.</p>
+    <p class="director-qualification"><strong>MCA</strong></p>
+    <p>With 3+ years at RJ Refrigeration &amp; Air Conditioning, Krishna manages administration, documentation, records and internal coordination to keep daily operations running smoothly.</p>
    </article>
   </div>
  </div>

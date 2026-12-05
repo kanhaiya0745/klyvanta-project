@@ -1,5 +1,9 @@
+@import '@fortawesome/fontawesome-free/css/fontawesome.min.css';
+@import '@fortawesome/fontawesome-free/css/brands.min.css';
+
 :root{--navy:#12285a;--deep:#0a1838;--orange:#f26a1b;--ice:#eef4fb;--ink:#17233f;--mute:#5b6784;--r:14px}
 *{box-sizing:border-box;margin:0;padding:0}
+img,svg,video{max-width:100%}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
 body{font:16px/1.65 'DM Sans',system-ui,sans-serif;color:var(--ink);background:#fff}
 h1,h2,h3{font-family:'Outfit',sans-serif;line-height:1.15;color:var(--navy)}
@@ -42,6 +46,7 @@ nav a:hover{border-color:var(--orange)}
 .dial .p{stroke:var(--orange);stroke-linecap:round;stroke-dasharray:var(--c);stroke-dashoffset:var(--c);transition:stroke-dashoffset 3.2s cubic-bezier(.2,.7,.2,1)}
 .dial b{font:800 76px/1 'Outfit';display:block}
 .dial span{font-size:14px;color:#c9d6f0}
+.dial .weather-details{display:block;margin-top:5px;font-size:12px;color:#aebfe1}
 
 /* about */
 .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
@@ -91,6 +96,7 @@ nav a:hover{border-color:var(--orange)}
 #team .person h3{font-size:22px;margin-bottom:4px}
 #team .person small{color:var(--orange);font-weight:700;display:block;font-size:15px;margin-bottom:16px}
 #team .person p{max-width:350px;margin:0 auto;text-align:center;font-size:16px;line-height:1.7;color:#777}
+#team .person .director-qualification{margin-bottom:8px;font-size:16px;color:var(--navy)}
 
 /* testimonials */
 .testi{background:var(--deep);color:#fff}
@@ -98,6 +104,11 @@ nav a:hover{border-color:var(--orange)}
 .quote{background:#ffffff10;border:1px solid #ffffff22;border-radius:var(--r);padding:26px}
 .quote p{color:#dbe5f8;margin-bottom:14px;font-size:15px}
 .quote b{color:var(--orange)}
+.testimonial-author{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.testimonial-author img{display:block;width:54px;height:54px;flex:0 0 54px;object-fit:cover;border-radius:50%;border:2px solid #ffffff55}
+.testimonial-author b{display:block;color:#fff}
+.testimonial-author span{display:block;color:#b9c8e6;font-size:14px}
+.quote .testimonial-text{margin:0;font-size:14px;line-height:1.65}
 
 /* faq */
 details{border:1px solid #dde6f3;border-radius:12px;padding:18px 22px;margin-bottom:12px}
@@ -134,7 +145,8 @@ footer .ci b{color:#fff;display:block}
 .soc a:hover{background:var(--orange);border-color:var(--orange)}
 .copy{border-top:1px solid #ffffff22;margin-top:50px;padding:22px 0;text-align:center;font-size:14px}
 .wa,.call,.top{position:fixed;z-index:60;box-shadow:0 8px 24px #0004;color:#fff;font-weight:700}
-.wa{left:20px;bottom:20px;background:#25d366;padding:14px 20px;border-radius:50px}
+.wa{left:20px;bottom:20px;width:54px;height:54px;display:grid;place-items:center;background:#25d366;border-radius:50%}
+.wa .fa-whatsapp{font-size:28px;color:#fff;line-height:1}
 .call{left:20px;bottom:84px;width:54px;height:54px;border-radius:50%;background:#2a9df4;display:grid;place-items:center;font-size:22px}
 .top{right:20px;bottom:20px;width:46px;height:46px;background:var(--orange);display:grid;place-items:center;font-size:22px;border-radius:6px}
 @media(max-width:980px){.fg{grid-template-columns:1fr 1fr}#team .wrap{max-width:980px}#team .team{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}#team .person:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 24px)/2)}}
@@ -145,6 +157,8 @@ footer .ci b{color:#fff;display:block}
 
 @media(max-width:860px){
  .menu{display:block}
+ .menu{margin-left:auto;min-width:44px;min-height:44px}
+ nav{position:static}
  nav ul{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;flex-direction:column;padding:18px;gap:14px;box-shadow:0 14px 24px #0002}
  nav ul.open{display:flex}
  .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
@@ -153,7 +167,46 @@ footer .ci b{color:#fff;display:block}
  .step::after{display:none}
  section{padding:60px 0}
 }
-@media(max-width:600px){#team .team{grid-template-columns:1fr;gap:18px}#team .person,#team .person:last-child:nth-child(odd){width:100%;min-height:0;padding:30px 24px;grid-column:auto}#team .director-avatar{width:120px;height:120px;margin-bottom:22px}.row{grid-template-columns:1fr}.stats .wrap,.steps{grid-template-columns:1fr}}
+@media(max-width:600px){
+ .wrap{padding-left:18px;padding-right:18px}
+ section{padding:48px 0}
+ .phero{padding:50px 0}
+ .phero p,.hero p{font-size:16px}
+ .hero h1{font-size:clamp(32px,9vw,42px)}
+ .hero .wrap{gap:30px;padding-top:38px;padding-bottom:42px}
+ .hero .btns{gap:10px}
+ .hero .btn{padding:12px 18px}
+ .dial{width:min(270px,78vw)}
+ .dial b{font-size:62px}
+ .about .wrap{gap:28px}
+ .stats{padding:38px 0}
+ .stats .wrap{gap:22px}
+ .stats b{font-size:38px}
+ .steps{gap:22px}
+ .step{padding-top:54px}
+ .contact .wrap{gap:30px}
+ form{padding:22px 18px}
+ .row{grid-template-columns:1fr}
+ footer{padding-top:48px}
+ .fg{grid-template-columns:1fr;gap:28px}
+ footer h4{margin-bottom:12px}
+ .copy{margin-top:32px;padding:18px 0;font-size:13px}
+ .call{left:14px;bottom:72px;width:46px;height:46px}
+ .wa{left:68px;bottom:14px;width:46px;height:46px}
+ .top{right:14px;bottom:14px;width:42px;height:42px}
+ #team .team{grid-template-columns:1fr;gap:18px}
+ #team .person,#team .person:last-child:nth-child(odd){width:100%;min-height:0;padding:30px 24px;grid-column:auto}
+ #team .director-avatar{width:120px;height:120px;margin-bottom:22px}
+}
+@media(max-width:380px){
+ .wrap{padding-left:16px;padding-right:16px}
+ .btn{padding:11px 15px;font-size:14px}
+ .hero .btns{align-items:stretch;flex-direction:column}
+ .hero .btns .btn{text-align:center}
+ .menu{font-size:25px}
+}
+@media(max-height:520px) and (max-width:860px){nav ul{max-height:calc(100dvh - 76px);overflow-y:auto}}
+.info,.ci{overflow-wrap:anywhere}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
 
 /* inner pages, active nav, call-to-action band */
@@ -165,4 +218,5 @@ nav a.active{border-color:var(--orange)}
 .phero::after{content:"";position:absolute;right:-80px;top:-90px;width:320px;height:320px;border-radius:50%;border:40px solid #f26a1b22}
 .cta{background:linear-gradient(120deg,var(--navy),var(--deep));text-align:center;padding:64px 0}
 .cta h2{color:#fff}.cta p{color:#c9d6f0;margin-bottom:24px}
+@media(max-width:600px){.phero{padding:50px 0}.phero h1{font-size:clamp(30px,8vw,40px)}.cta{padding:48px 0}.cta p{margin-bottom:20px}}
 

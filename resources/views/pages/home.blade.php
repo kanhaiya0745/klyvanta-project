@@ -15,9 +15,13 @@
    <p>From a single split AC to VRF and chiller plants, Klyvanta Solution handles design, supply, installation, electrical work and after-sales service under one roof.</p>
    <div class="btns"><a class="btn" href="{{ route('contact') }}">Get a free quote</a><a class="btn ghost" href="{{ route('services') }}">See our services</a></div>
   </div>
-  <div class="dial" id="dial">
+  <div class="dial" id="dial" data-weather-widget data-weather-url="{{ route('weather.current') }}">
    <svg viewBox="0 0 100 100"><circle class="t" cx="50" cy="50" r="46"/><circle class="p" id="arc" cx="50" cy="50" r="46"/></svg>
-   <div><b><span id="temp" style="color:#fff;font-size:inherit">38</span>&deg;</b><span>Cooling to a comfortable 24&deg;C</span></div>
+   <div>
+    <b><span class="weather-temp" data-weather-temp id="temp" style="color:#fff;font-size:inherit">38</span>&deg;</b>
+    <span class="weather-summary" data-weather-summary id="weather-summary">Cooling to a comfortable 24&deg;C</span>
+    <span class="weather-details" data-weather-details id="weather-details" hidden></span>
+   </div>
   </div>
  </div>
 </section>
@@ -74,11 +78,20 @@
 <section class="testi">
  <div class="wrap">
   <h2 class="rv">What clients say</h2>
-  <p class="lead rv">Sample text. Replace with real reviews before publishing.</p>
+  <p class="lead rv">Hear from clients about their experience with Klyvanta Solution.</p>
   <div class="grid rv">
-   <div class="quote"><p>"Placeholder review about on-time installation and neat work."</p><b>Client Name, City</b></div>
-   <div class="quote"><p>"Placeholder review about quick service and friendly support."</p><b>Client Name, City</b></div>
-   <div class="quote"><p>"Placeholder review about fair pricing and a system that works well."</p><b>Client Name, City</b></div>
+   <article class="quote">
+    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-delhi.png') }}" alt="" loading="lazy"><div><b>Customer</b><span>New Delhi</span></div></div>
+    <p class="testimonial-text">“Professional HVAC service, strong coordination and responsive support from a technically knowledgeable team.”</p>
+   </article>
+   <article class="quote">
+    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-faridabad.png') }}" alt="" loading="lazy"><div><b>Customer</b><span>Faridabad, Haryana</span></div></div>
+    <p class="testimonial-text">“A helpful, responsive team that delivered quality installation and commendable customer support.”</p>
+   </article>
+   <article class="quote">
+    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-noida.png') }}" alt="" loading="lazy"><div><b>Customer</b><span>Noida, Uttar Pradesh</span></div></div>
+    <p class="testimonial-text">“Reliable HVAC service, clear communication and support throughout the process.”</p>
+   </article>
   </div>
  </div>
 </section>
