@@ -82,12 +82,15 @@ nav a:hover{border-color:var(--orange)}
 .chips span{padding:11px 22px;border-radius:50px;background:#fff;border:1px solid #cfdaec;font-weight:500}
 
 /* directors */
-.team{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.person{text-align:center;padding:30px 24px;border-radius:var(--r);border:1px solid #dde6f3}
-.avatar{width:104px;height:104px;border-radius:50%;margin:0 auto 16px;background:linear-gradient(135deg,var(--navy),#27478f);display:grid;place-items:center;color:#fff;font:700 34px 'Outfit';border:4px solid var(--ice);outline:2px solid var(--orange)}
-.person h3{font-size:20px}
-.person small{color:var(--orange);font-weight:700;display:block;margin:2px 0 10px}
-.person p{font-size:15px;color:var(--mute)}
+#team{background:#fff}
+#team .wrap{max-width:1320px}
+#team .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;align-items:stretch}
+#team .person{min-width:0;min-height:364px;padding:34px 30px;border:1px solid #e1e6ed;border-radius:18px;background:#fff;text-align:center;transition:transform .25s ease,border-color .25s ease}
+#team .person:hover{transform:translateY(-4px);border-color:#f3b18c}
+#team .director-avatar{display:block;width:120px;height:120px;margin:2px auto 22px;border:4px solid #fff;outline:2px solid var(--orange);border-radius:50%;object-fit:cover;object-position:center 18%;background:#f6f8fc}
+#team .person h3{font-size:22px;margin-bottom:4px}
+#team .person small{color:var(--orange);font-weight:700;display:block;font-size:15px;margin-bottom:16px}
+#team .person p{max-width:350px;margin:0 auto;text-align:center;font-size:16px;line-height:1.7;color:#777}
 
 /* testimonials */
 .testi{background:var(--deep);color:#fff}
@@ -134,7 +137,7 @@ footer .ci b{color:#fff;display:block}
 .wa{left:20px;bottom:20px;background:#25d366;padding:14px 20px;border-radius:50px}
 .call{left:20px;bottom:84px;width:54px;height:54px;border-radius:50%;background:#2a9df4;display:grid;place-items:center;font-size:22px}
 .top{right:20px;bottom:20px;width:46px;height:46px;background:var(--orange);display:grid;place-items:center;font-size:22px;border-radius:6px}
-@media(max-width:980px){.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:980px){.fg{grid-template-columns:1fr 1fr}#team .wrap{max-width:980px}#team .team{grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}#team .person:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 24px)/2)}}
 @media(max-width:560px){.fg{grid-template-columns:1fr}}
 
 .rv{opacity:0;transform:translateY(22px);transition:.7s}
@@ -148,10 +151,9 @@ footer .ci b{color:#fff;display:block}
  .hero .wrap{min-height:0}
  .stats .wrap,.steps{grid-template-columns:1fr 1fr}
  .step::after{display:none}
- .team{grid-template-columns:1fr}
  section{padding:60px 0}
 }
-@media(max-width:520px){.row{grid-template-columns:1fr}.stats .wrap,.steps{grid-template-columns:1fr}}
+@media(max-width:600px){#team .team{grid-template-columns:1fr;gap:18px}#team .person,#team .person:last-child:nth-child(odd){width:100%;min-height:0;padding:30px 24px;grid-column:auto}#team .director-avatar{width:120px;height:120px;margin-bottom:22px}.row{grid-template-columns:1fr}.stats .wrap,.steps{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto}.rv{opacity:1;transform:none}}
 
 /* inner pages, active nav, call-to-action band */

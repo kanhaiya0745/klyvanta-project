@@ -23,11 +23,23 @@
 <section id="team">
  <div class="wrap">
   <h2 class="rv">Meet our directors</h2>
-  <p class="lead rv">The people leading Klyvanta Solution. Replace these placeholders with real details.</p>
+  <p class="lead rv">Meet the team guiding our technical work, business operations and day-to-day coordination.</p>
   <div class="team rv">
-   <div class="person"><div class="avatar">D1</div><h3>Director Name 1</h3><small>Managing Director</small><p>Short bio placeholder: experience, expertise and what they bring to the company.</p></div>
-   <div class="person"><div class="avatar">D2</div><h3>Director Name 2</h3><small>Director, Operations</small><p>Short bio placeholder: experience, expertise and what they bring to the company.</p></div>
-   <div class="person"><div class="avatar">D3</div><h3>Director Name 3</h3><small>Director, Projects</small><p>Short bio placeholder: experience, expertise and what they bring to the company.</p></div>
+   <article class="person">
+    <img class="director-avatar" src="{{ asset('images/directors/ram-janm-sahu.jpeg') }}" alt="Ram Janm Sahu" loading="lazy">
+    <h3>Ram Janm Sahu</h3><small>Founder &amp; CEO</small>
+    <p>With 10+ years in HVAC, Ram specializes in VRF systems, chiller plants and complete air conditioning solutions. He leads technical direction and project delivery across government, private-sector and GeM work.</p>
+   </article>
+   <article class="person">
+    <img class="director-avatar" src="{{ asset('images/directors/ashok-kumar-sahu.jpeg') }}" alt="Ashok Kumar Sahu" loading="lazy">
+    <h3>Ashok Kumar Sahu</h3><small>Managing Director</small>
+    <p>A B.A. LL.B. graduate with 5+ years at RJ Refrigeration &amp; Air Conditioning, Ashok oversees finance, tax, accounts and statutory compliance, supporting sound governance and transparent operations.</p>
+   </article>
+   <article class="person">
+    <img class="director-avatar" src="{{ asset('images/directors/krishna-kanhaiya.jpeg') }}" alt="Krishna Kanhaiya" loading="lazy">
+    <h3>Krishna Kanhaiya</h3><small>Executive Director</small>
+    <p>An MCA graduate with 3+ years at RJ Refrigeration &amp; Air Conditioning, Krishna manages administration, documentation, records and internal coordination to keep daily operations running smoothly.</p>
+   </article>
   </div>
  </div>
 </section>

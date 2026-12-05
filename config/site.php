@@ -2,11 +2,11 @@
 return [
  'company' => 'Klyvanta Solution Pvt Ltd',
  'tagline' => 'Complete AC & HVAC Solutions',
- 'phone' => '+91 XXXXX XXXXX',
- 'phone_digits' => '91XXXXXXXXXX',
- 'whatsapp' => '91XXXXXXXXXX',
- 'email' => 'info@yourdomain.com',
- 'address' => 'Your office address, City, State, PIN',
+ 'phone' => '+91 88825 27986',
+ 'phone_digits' => '918882527986',
+ 'whatsapp' => '918882527986',
+ 'email' => 'klyvantasolutionpvtltd@gmail.com',
+ 'address' => 'Registered Office: F3/B/7 SDV Lakkarpur, Gurukul Indraprashtha, Faridabad Haryana - 121003 ',
  'working_hours' => 'Mon - Sat, 9:00 AM - 7:00 PM',
  'social' => ['facebook'=>'#','pinterest'=>'#','instagram'=>'#','linkedin'=>'#'],
  'services' => [
