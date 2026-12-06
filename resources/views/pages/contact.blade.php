@@ -18,7 +18,7 @@
   </div>
   <form action="{{ route('contact.store') }}" method="POST" class="rv">
    @csrf
-   <div class="form-trap" aria-hidden="true"><label>Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+   <div class="form-trap d-none" aria-hidden="true"><label>Leave this field empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
    @if(session('success'))<p role="status" class="form-success">{{ session('success') }}</p>@endif
    @if($errors->any())<div role="alert" class="form-errors"><ul>@foreach($errors->all() as $error)<li>{{ $error }}</li>@endforeach</ul></div>@endif
    <div class="row"><input name="name" value="{{ old('name') }}" placeholder="Your name" required aria-label="Your name"><input name="phone" value="{{ old('phone') }}" type="tel" placeholder="Phone number" required aria-label="Phone number"></div>

@@ -574,7 +574,8 @@ details p {
 }
 .contact .wrap {
     display: grid;
-    grid-template-columns: 0.9fr 1.1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
     gap: 48px;
 }
 .info li {
@@ -593,10 +594,17 @@ form {
     display: grid;
     gap: 14px;
 }
+.contact form {
+    min-width: 0;
+}
 .row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 14px;
+}
+.contact .row {
+    width: 100%;
+    margin: 0;
 }
 input,
 select,
