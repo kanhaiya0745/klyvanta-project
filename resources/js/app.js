@@ -43,3 +43,122 @@ if(weatherWidgets.length&&'geolocation' in navigator){
  },()=>{},{enableHighAccuracy:false,maximumAge:600000,timeout:7000});
 }
 if('IntersectionObserver' in window){const reveal=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('on');reveal.unobserve(e.target);}}),{threshold:.15});document.querySelectorAll('.rv').forEach(n=>reveal.observe(n));const counters=new IntersectionObserver(entries=>entries.forEach(e=>{if(!e.isIntersecting)return;const b=e.target,n=+b.dataset.n,s=b.dataset.s,st=performance.now();const tick=t=>{const p=Math.min((t-st)/1600,1);b.textContent=Math.round(n*p)+s;if(p<1)requestAnimationFrame(tick);};requestAnimationFrame(tick);counters.unobserve(b);}),{threshold:.5});document.querySelectorAll('[data-n]').forEach(n=>counters.observe(n));}
+
+const contactForm = document.querySelector('.contact-form-card');
+
+if (contactForm) {
+    const contactFields = Array.from(
+        contactForm.querySelectorAll('input[name], select[name], textarea[name]')
+    ).filter(field => field.name !== 'website');
+
+    const getValidationMessage = field => {
+        if (field.validity.valueMissing) {
+            const labels = {
+                name: 'Please enter your full name.',
+                phone: 'Please enter your phone number.',
+                service: 'Please select a service.',
+                message: 'Please enter your project details.',
+            };
+
+            return labels[field.name] || 'Please complete this field.';
+        }
+
+        if (field.validity.tooShort) {
+            return 'Enter at least 7 characters for your phone number.';
+        }
+
+        if (field.validity.patternMismatch) {
+            return 'Enter a valid phone number using digits, spaces, +, parentheses or hyphens.';
+        }
+
+        if (field.validity.tooLong) {
+            return 'This field has reached its maximum length.';
+        }
+
+        return '';
+    };
+
+    const updateValidationMessage = (field, message) => {
+        const feedback = document.getElementById(`${field.name}-client-error`);
+        const describedBy = new Set(
+            (field.getAttribute('aria-describedby') || '')
+                .split(/\s+/)
+                .filter(Boolean)
+        );
+
+        if (!feedback) {
+            return;
+        }
+
+        feedback.textContent = message;
+        feedback.hidden = message === '';
+        field.setAttribute('aria-invalid', message === '' ? 'false' : 'true');
+
+        if (message) {
+            describedBy.add(feedback.id);
+        } else {
+            describedBy.delete(feedback.id);
+        }
+
+        if (describedBy.size > 0) {
+            field.setAttribute('aria-describedby', Array.from(describedBy).join(' '));
+        } else {
+            field.removeAttribute('aria-describedby');
+        }
+    };
+
+    const validateFieldAfterInteraction = field => {
+        const serverError = field.parentElement.querySelector(
+            '.field-error:not(.client-validation-error)'
+        );
+        const clientError = document.getElementById(`${field.name}-client-error`);
+        const hasVisibleError = (serverError && !serverError.hidden)
+            || (clientError && !clientError.hidden);
+
+        if (serverError) {
+            serverError.hidden = true;
+        }
+
+        if (field.validity.valid) {
+            updateValidationMessage(field, '');
+        } else if (hasVisibleError) {
+            updateValidationMessage(field, getValidationMessage(field));
+        }
+
+        const errorSummary = contactForm.querySelector('.form-errors');
+
+        if (errorSummary) {
+            errorSummary.hidden = true;
+        }
+    };
+
+    contactForm.addEventListener('invalid', event => {
+        const field = event.target;
+
+        if (!contactFields.includes(field)) {
+            return;
+        }
+
+        const serverError = field.parentElement.querySelector(
+            '.field-error:not(.client-validation-error)'
+        );
+
+        if (serverError) {
+            serverError.hidden = true;
+        }
+
+        updateValidationMessage(field, getValidationMessage(field));
+    }, true);
+
+    contactForm.addEventListener('input', event => {
+        if (contactFields.includes(event.target)) {
+            validateFieldAfterInteraction(event.target);
+        }
+    });
+
+    contactForm.addEventListener('change', event => {
+        if (contactFields.includes(event.target)) {
+            validateFieldAfterInteraction(event.target);
+        }
+    });
+}

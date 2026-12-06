@@ -1,17 +1,32 @@
 <?php
 return [
- 'company' => 'Klyvanta Solution Pvt Ltd',
- 'tagline' => 'Complete AC & HVAC Solutions',
- 'phone' => '+91 88825 27986',
- 'phone_digits' => '918882527986',
+ 'company' => env('SITE_COMPANY', 'Klyvanta Solution Pvt Ltd'),
+ 'tagline' => env('SITE_TAGLINE', 'Complete AC & HVAC Solutions'),
+ 'phone' => env('SITE_PHONE', '+91 88825 27986'),
+ 'phone_digits' => env('SITE_PHONE_DIGITS', '918882527986'),
  'additional_phones' => [
-  ['number' => '+91 99909 65184', 'digits' => '919990965184'],
-  ['number' => '+91 95604 04881', 'digits' => '919560404881'],
+  [
+   'number' => env('SITE_ADDITIONAL_PHONE_1', '+91 99909 65184'),
+   'digits' => env('SITE_ADDITIONAL_PHONE_1_DIGITS', '919990965184'),
+  ],
+  [
+   'number' => env('SITE_ADDITIONAL_PHONE_2', '+91 95604 04881'),
+   'digits' => env('SITE_ADDITIONAL_PHONE_2_DIGITS', '919560404881'),
+  ],
  ],
- 'whatsapp' => '918882527986',
- 'email' => 'klyvantasolutionpvtltd@gmail.com',
- 'address' => 'Registered Office: F3/B/7 SDV Lakkarpur, Gurukul Indraprashtha, Faridabad Haryana - 121003 ',
- 'working_hours' => 'Mon - Sat, 9:00 AM - 7:00 PM',
+ 'whatsapp' => env('SITE_WHATSAPP', '918882527986'),
+ 'email' => env('SITE_EMAIL', 'klyvantasolutionpvtltd@gmail.com'),
+ 'address' => env('SITE_ADDRESS', 'Registered Office: F3/B/7 SDV Lakkarpur, Gurukul Indraprashtha, Faridabad Haryana - 121003'),
+ 'working_hours' => env('SITE_WORKING_HOURS', 'Mon - Sat, 9:00 AM - 7:00 PM'),
+ 'contact_services' => [
+  'Split / window AC',
+  'Ductable AC',
+  'VRF / VRV system',
+  'Chiller',
+  'Electrical work',
+  'AMC / maintenance',
+  'Other',
+ ],
  'social' => ['facebook'=>'#','pinterest'=>'#','instagram'=>'#','linkedin'=>'#'],
  'services' => [
   [

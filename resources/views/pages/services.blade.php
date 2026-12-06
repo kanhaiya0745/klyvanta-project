@@ -9,7 +9,7 @@
   <h2 class="rv">One partner for every cooling need</h2>
   <p class="lead rv">Residential, commercial and industrial. Tell us your space and budget and we will recommend the right system.</p>
   <div class="grid">
-@foreach (config('site.services') as $item)
+@foreach (config('klyvanta.services') as $item)
 <div class="card rv"><i>{{ $item[0] }}</i><h3>{{ $item[1] }}</h3><p>{{ $item[2] }}</p></div>
 @endforeach
 </div>

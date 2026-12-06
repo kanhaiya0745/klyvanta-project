@@ -68,7 +68,7 @@
             <p class="lead rv">Residential, commercial and industrial. Tell us your space and budget and we will recommend
                 the right system.</p>
             <div class="grid">
-                @foreach (array_slice(config('site.services'), 0, 6) as $item)
+                @foreach (array_slice(config('klyvanta.services'), 0, 6) as $item)
                     <div class="card rv"><i>{{ $item[0] }}</i>
                         <h3>{{ $item[1] }}</h3>
                         <p>{{ $item[2] }}</p>
@@ -93,7 +93,7 @@
             <h2 class="rv">Why choose Klyvanta</h2>
             <p class="lead rv">What you can expect when you work with us.</p>
             <div class="grid">
-                @foreach (config('site.why') as $item)
+                @foreach (config('klyvanta.why') as $item)
                     <div class="card rv">
                         <h3>{{ $item[0] }}</h3>
                         <p>{{ $item[1] }}</p>

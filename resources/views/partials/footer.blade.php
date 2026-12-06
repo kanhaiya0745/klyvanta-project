@@ -2,10 +2,10 @@
  <div class="wrap">
   <div class="fg">
    <div>
-    <img src="{{ asset('images/logo.png') }}" alt="{{ config('site.company') }}">
-    <p>{{ config('site.company') }} designs, supplies, installs and maintains air conditioning and electrical systems for homes, offices and industries. Our team focuses on right-sized systems, neat workmanship and dependable after-sales support.</p>
+    <img src="{{ asset('images/logo.png') }}" alt="{{ config('klyvanta.company') }}">
+    <p>{{ config('klyvanta.company') }} designs, supplies, installs and maintains air conditioning and electrical systems for homes, offices and industries. Our team focuses on right-sized systems, neat workmanship and dependable after-sales support.</p>
     <div class="soc">
-     <a href="{{ config('site.social.facebook') }}" aria-label="Facebook">f</a><a href="{{ config('site.social.pinterest') }}" aria-label="Pinterest">P</a><a href="{{ config('site.social.instagram') }}" aria-label="Instagram">ig</a><a href="{{ config('site.social.linkedin') }}" aria-label="LinkedIn">in</a>
+     <a href="{{ config('klyvanta.social.facebook') }}" aria-label="Facebook">f</a><a href="{{ config('klyvanta.social.pinterest') }}" aria-label="Pinterest">P</a><a href="{{ config('klyvanta.social.instagram') }}" aria-label="Instagram">ig</a><a href="{{ config('klyvanta.social.linkedin') }}" aria-label="LinkedIn">in</a>
     </div>
    </div>
    <div>
@@ -41,18 +41,18 @@
    <div>
     <h4>Contact Info</h4>
     <ul class="ci">
-     <li><b>Address</b>{{ config('site.address') }}</li>
+     <li><b>Address</b>{{ config('klyvanta.address') }}</li>
      <li>
       <b>Phone</b>
-      <a href="tel:{{ config('site.phone_digits') }}">{{ config('site.phone') }}</a>
-      @foreach(config('site.additional_phones') as $phone)
+      <a href="tel:{{ config('klyvanta.phone_digits') }}">{{ config('klyvanta.phone') }}</a>
+      @foreach(config('klyvanta.additional_phones') as $phone)
        <br><a href="tel:{{ $phone['digits'] }}">{{ $phone['number'] }}</a>
       @endforeach
      </li>
-     <li><b>Email</b><a href="mailto:{{ config('site.email') }}">{{ config('site.email') }}</a></li>
+     <li><b>Email</b><a href="mailto:{{ config('klyvanta.email') }}">{{ config('klyvanta.email') }}</a></li>
     </ul>
    </div>
   </div>
-  <div class="copy">&copy; <span id="yr"></span> {{ config('site.company') }}. All Rights Reserved.</div>
+  <div class="copy">&copy; <span id="yr"></span> {{ config('klyvanta.company') }}. All Rights Reserved.</div>
  </div>
 </footer>

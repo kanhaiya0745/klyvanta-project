@@ -1,6 +1,6 @@
 <header>
  <div class="wrap nav">
-  <a href="{{ route('home') }}"><img src="{{ asset('images/logo.png') }}" alt="{{ config('site.company') }}"></a>
+  <a href="{{ route('home') }}"><img src="{{ asset('images/logo.png') }}" alt="{{ config('klyvanta.company') }}"></a>
   <button class="menu" aria-label="Toggle menu" aria-controls="links" aria-expanded="false" type="button">&#9776;</button>
   <nav aria-label="Main navigation"><ul id="links">
    @foreach (['home'=>'Home','about'=>'About','services'=>'Services','strength'=>'Our Strength','projects'=>'Projects','careers'=>'Careers','contact'=>'Contact'] as $name=>$label)

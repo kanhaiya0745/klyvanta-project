@@ -9,7 +9,7 @@
   <h2 class="rv">Spaces we cool and power</h2>
   <p class="lead rv">We work across residential and commercial sites. Add your project photos and client names here later.</p>
   <div class="chips rv">
-@foreach(config('site.industries') as $industry)<span>{{ $industry }}</span>@endforeach
+@foreach(config('klyvanta.industries') as $industry)<span>{{ $industry }}</span>@endforeach
 </div>
  </div>
 </section>

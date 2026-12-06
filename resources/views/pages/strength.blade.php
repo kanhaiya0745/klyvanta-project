@@ -23,7 +23,7 @@
             <h2 class="rv">Why choose Klyvanta</h2>
             <p class="lead rv">What you can expect when you work with us.</p>
             <div class="grid">
-                @foreach (config('site.why') as $item)
+                @foreach (config('klyvanta.why') as $item)
                     <div class="card rv">
                         <h3>{{ $item[0] }}</h3>
                         <p>{{ $item[1] }}</p>
