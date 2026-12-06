@@ -101,7 +101,7 @@
   <div class="career-contact">
    <h2>How to Apply</h2>
    <p>Send your updated resume or work experience details to:</p>
-   <a href="mailto:klyvanatasolutionpvtltd@gmail.com">klyvanatasolutionpvtltd@gmail.com</a>
+   <a href="mailto:klyvantasolutionpvtltd@gmail.com">klyvantasolutionpvtltd@gmail.com</a>
    <h3>Email subject</h3>
    <ul>
     <li>Application for HVAC Engineer</li>
