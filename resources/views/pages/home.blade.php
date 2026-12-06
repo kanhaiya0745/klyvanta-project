@@ -81,15 +81,15 @@
   <p class="lead rv">Hear from clients about their experience with Klyvanta Solution.</p>
   <div class="grid rv">
    <article class="quote">
-    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-delhi.png') }}" alt="" loading="lazy"><div><b>Customer</b><span>New Delhi</span></div></div>
+    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-delhi.png') }}" alt="" loading="lazy"><div><b>Mohan Rathore</b><span>New Delhi</span></div></div>
     <p class="testimonial-text">“Professional HVAC service, strong coordination and responsive support from a technically knowledgeable team.”</p>
    </article>
    <article class="quote">
-    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-faridabad.png') }}" alt="" loading="lazy"><div><b>Customer</b><span>Faridabad, Haryana</span></div></div>
+    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-faridabad.png') }}" alt="" loading="lazy"><div><b>Priya Mehta</b><span>Faridabad, Haryana</span></div></div>
     <p class="testimonial-text">“A helpful, responsive team that delivered quality installation and commendable customer support.”</p>
    </article>
    <article class="quote">
-    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-noida.png') }}" alt="" loading="lazy"><div><b>Customer</b><span>Noida, Uttar Pradesh</span></div></div>
+    <div class="testimonial-author"><img src="{{ asset('images/testimonials/customer-noida.png') }}" alt="" loading="lazy"><div><b>Rameshwar Mali</b><span>Noida, Uttar Pradesh</span></div></div>
     <p class="testimonial-text">“Reliable HVAC service, clear communication and support throughout the process.”</p>
    </article>
   </div>
